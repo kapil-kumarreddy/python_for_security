@@ -1,1 +1,27 @@
+#  Python for Security: Multi-Threaded Recon Suite
 
+This repository serves as a growing portfolio of Python-based cybersecurity tools. The primary focus is on developing high-performance, industrial-grade scripts for reconnaissance and vulnerability analysis.
+
+##  Project 1: Multi-Threaded Directory & Subdomain Scout
+
+A high-speed discovery tool designed to map the attack surface of web applications. Unlike basic scripts, this tool is built for performance and stealth.
+
+###  Key Features
+* **High-Speed Concurrency:** Implements `concurrent.futures.ThreadPoolExecutor` to manage a pool of workers, allowing for dozens of simultaneous requests without crashing the host system.
+* **Professional CLI Interface:** Utilizes `argparse` for a standardized command-line experience.
+* **Identity Spoofing:** Includes custom `User-Agent` headers to bypass basic security filters and mimic legitimate browser traffic.
+* **Universal Compatibility:** Designed to handle any IP, Port, or Domain through dynamic command-line arguments.
+
+###  Technical Stack
+* **Language:** Python 3.10+
+* **Libraries:** `requests`, `argparse`, `concurrent.futures`
+* **Environment:** Verified on **Kali Linux** using **Dockerized DVWA** (Damn Vulnerable Web Application).
+
+---
+
+##  Installation & Usage
+
+### 1. Clone the Repository
+```bash
+git clone [https://github.com/kapil-kumarreddy/python_for_security.git](https://github.com/kapil-kumarreddy/python_for_security.git)
+cd python_for_security
